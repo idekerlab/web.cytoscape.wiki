@@ -11,11 +11,11 @@
   * Static URL (contains CX??)
 
 #### UI Components
-* Network Visualization
+* Network Visualizer
 * Style Selector
     * Generated from CX
 * Layout
-* **Share** Button
+* ***Share*** Button
   * Generate URL for sharing the result
   * The URL encodes the following:
     * Network location
@@ -23,7 +23,7 @@
     * Zoom level
 
 ### Others
-* Uses external service for CX &rarr; Cytoscape.js JSON conversion
+* This app uses external service for CX &rarr; Cytoscape.js JSON conversion
 * Expandable
   * Should be expandable with future components
     * Table Browser
